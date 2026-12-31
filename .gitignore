@@ -1,0 +1,54 @@
+# The family never enters this repository: data lives in ~/.local/share/geneacine
+*.ged
+*.gedcom
+*.gramps
+*.gpkg
+*.sqlite*
+*.db
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.pdf
+*.zip
+/donnees/
+# Invented family and icons of the application
+!/demo/**/*.gramps
+!/demo/**/*.jpg
+!/demo/**/*.jpeg
+!/demo/**/*.png
+!/demo/**/*.webp
+!/demo/**/*.pdf
+!/frontend/public/icone-192.png
+!/frontend/public/icone-512.png
+
+# Secrets
+.env
+.env.*
+!.env.example
+security_findings.md
+
+# Tools
+__pycache__/
+.venv/
+node_modules/
+dist/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+.playwright-mcp/
+.claude/
+roadmap.html
+
+# Fetched by scripts/map_data.sh --names
+/frontend/src/map/world/names.json
+
+# Fetched by scripts/region_names.sh
+/backend/geneacine/region_names.*
+
+# Azimut: the roadmap stays on this machine, never in git
+/roadmap.toml
+/roadmap/
+/azimut.toml

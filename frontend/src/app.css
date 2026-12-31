@@ -1,0 +1,281 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/newsreader';
+@import '@fontsource-variable/newsreader/wght-italic.css';
+
+/* The fan and the map read the colours as #rrggbb: keep them written that way. A colour of
+   one theme needs its pair in the other: app.test.ts measures both. */
+:root {
+  color-scheme: light;
+  --paper: #dfe0da;
+  --surface: #ecece8;
+  --surface-active: #d3d4ce;
+  /* What the forms are lit with. */
+  --lift: #ffffff;
+  /* The open tab, on its bar. */
+  --tab: #f6f6f5;
+  --line: #f1f1ec;
+  --ink: #1d1e1b;
+  --ink-soft: #5a5c55;
+  /* The same on a bubble, which has the colour of the ink. */
+  --on-ink-soft: #c9cac3;
+  --alert: #9a3b2e;
+  --grandparent-1: #bdb09f;
+  --grandparent-2: #a9c8a3;
+  --grandparent-3: #a4b7c4;
+  --grandparent-4: #c6adae;
+  /* What holds in green, what does not in red. */
+  --proved: #90a98b;
+  --known: #b2ceac;
+  --probable: #d0e1cc;
+  --told: #e7d0cd;
+  --unsourced: #cfa19b;
+  /* Names and dates over coloured cells and ribbons, including the selected path. */
+  --chart-ink: #1d1e1b;
+  --flow-years-opacity: 0.85;
+  /* How much the names and portraits lose in the fan where the chain is broken. */
+  --faint: 0.55;
+  --portrait-faint: 0.55;
+  /* The light behind somebody of whom something new is known, and its edge. */
+  --shine: #fff9e2;
+  --shine-edge: #fff9e2;
+  /* One per large area of Europe, in the order of GROUPS in areas.py: neighbours are as far
+     apart as soft colours can be. origins/origins.ts gives its shade to each region. */
+  --origin-0: #e9c2cc;
+  --origin-1: #a3b99d;
+  --origin-2: #c3caf9;
+  --origin-3: #d2a788;
+  --origin-4: #acd8d7;
+  --origin-5: #c4a7bd;
+  --origin-6: #cdd3a2;
+  --origin-7: #94b4db;
+  --origin-8: #eac3bb;
+  --origin-9: #94bbad;
+  --origin-10: #dbc2ef;
+  --origin-11: #c2b081;
+  --origin-12: #afd4e6;
+  --origin-13: #cca6ac;
+  --origin-14: #b3dab4;
+  --origin-15: #acacda;
+  --origin-16: #e4c8af;
+  --origin-17: #8fbabe;
+  --origin-18: #edbdda;
+  --origin-19: #abb889;
+  --origin-20: #bdcfed;
+  --origin-21: #cca89c;
+  --origin-22: #9fdcce;
+  --origin-23: #c2a5cd;
+  --origin-24: #d6cead;
+  --origin-25: #95b6cb;
+  --origin-26: #f6bdc1;
+  --origin-27: #91be9d;
+  --origin-28: #cec9ea;
+  --origin-29: #c4ad92;
+  --origin-30: #9bdae6;
+  --origin-31: #d2a0b8;
+  --origin-32: #c5d4b4;
+  --origin-33: #a4b1cf;
+  --origin-34: #f3c1aa;
+  --origin-35: #80bfb6;
+  --origin-36: #ddc4df;
+  --origin-37: #b6b391;
+  --origin-38: #a8d4f6;
+  --origin-39: #d8a19f;
+  /* No origin dominates, then most of it is unknown. */
+  --origin-mixed: #c3c4bd;
+  --origin-unknown: #ecece8;
+  --sea: #c6d0d0;
+  /* The names of its background, which are pale. */
+  --map-name: #5a5c55;
+  --pin: #3a4845;
+  --pin-active: #76543c;
+  --serif: 'Newsreader Variable', Georgia, serif;
+  --sans: 'Inter Variable', system-ui, sans-serif;
+  --shade: #1d1e1b;
+  --shadow: 0 2px 12px rgb(29 30 27 / 8%);
+  --shadow-tab: 0 1px 4px rgb(29 30 27 / 12%);
+  --shadow-menu: 0 6px 28px rgb(29 30 27 / 16%);
+  --shadow-panel: 0 8px 40px rgb(29 30 27 / 14%);
+  --shadow-dialog: 0 12px 60px rgb(29 30 27 / 22%);
+  /* Around the floating elements. */
+  --edge: 24px;
+}
+
+/* The dark theme, and what is dark in both: the viewer of documents. The origins keep the
+   hues and the distances of the light ones, with a text that is light. */
+:root[data-theme='dark'],
+.dark {
+  color-scheme: dark;
+  --paper: #121311;
+  --surface: #1d1e1b;
+  --surface-active: #34362f;
+  --lift: #3c3e37;
+  --tab: #474a41;
+  --line: #2b2c28;
+  --ink: #ecece6;
+  --ink-soft: #a7a9a0;
+  --on-ink-soft: #55574f;
+  --alert: #f0a394;
+  --grandparent-1: #634e33;
+  --grandparent-2: #3e5b3c;
+  --grandparent-3: #345673;
+  --grandparent-4: #70444c;
+  --proved: #2f6138;
+  --known: #3b4d3a;
+  --probable: #2b392b;
+  --told: #4a302c;
+  --unsourced: #743a30;
+  --chart-ink: #ffffff;
+  --flow-years-opacity: 0.92;
+  --faint: 0.18;
+  --portrait-faint: 0.4;
+  --shine: #6b5626;
+  --shine-edge: #e8c877;
+  --origin-0: #64344c;
+  --origin-1: #243720;
+  --origin-2: #434372;
+  --origin-3: #4b2901;
+  --origin-4: #14534e;
+  --origin-5: #3d2c3b;
+  --origin-6: #524b0c;
+  --origin-7: #0e3558;
+  --origin-8: #63413a;
+  --origin-9: #083e2e;
+  --origin-10: #594069;
+  --origin-11: #3d3101;
+  --origin-12: #2f4d62;
+  --origin-13: #53282e;
+  --origin-14: #295135;
+  --origin-15: #392a56;
+  --origin-16: #634311;
+  --origin-17: #023940;
+  --origin-18: #6b3a52;
+  --origin-19: #333701;
+  --origin-20: #374970;
+  --origin-21: #4d2921;
+  --origin-22: #015645;
+  --origin-23: #49264d;
+  --origin-24: #4f4b28;
+  --origin-25: #12364c;
+  --origin-26: #6b3a3c;
+  --origin-27: #133c1b;
+  --origin-28: #4e4461;
+  --origin-29: #433013;
+  --origin-30: #07505c;
+  --origin-31: #4b2536;
+  --origin-32: #385121;
+  --origin-33: #2d3260;
+  --origin-34: #6b3921;
+  --origin-35: #013833;
+  --origin-36: #604059;
+  --origin-37: #3c3c01;
+  --origin-38: #254868;
+  --origin-39: #55211e;
+  --origin-mixed: #3b3c37;
+  --origin-unknown: #262723;
+  --sea: #1e2b2e;
+  --map-name: #c8cac1;
+  --pin: #b7c9c4;
+  --pin-active: #e6b48c;
+  --shade: #000000;
+  /* A shadow says little on so dark a page: an edge does. */
+  --shadow: 0 0 0 1px #2b2c28, 0 2px 12px rgb(0 0 0 / 40%);
+  --shadow-tab: 0 1px 4px rgb(0 0 0 / 40%);
+  --shadow-menu: 0 0 0 1px #34362f, 0 6px 28px rgb(0 0 0 / 55%);
+  --shadow-panel: 0 0 0 1px #2b2c28, 0 8px 40px rgb(0 0 0 / 50%);
+  --shadow-dialog: 0 0 0 1px #34362f, 0 12px 60px rgb(0 0 0 / 65%);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --edge: 12px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 15px/1.5 var(--sans);
+}
+
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* That of the browser cannot be read here. */
+:root[data-theme='dark'] ::placeholder,
+.dark ::placeholder {
+  color: var(--ink-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* What floats over the page: one control, or several side by side. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 18px;
+  gap: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+button.pill:hover,
+.pill button:hover {
+  background: color-mix(in srgb, var(--surface), var(--surface-active) 55%);
+}
+
+button.pill[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+/* What scrolls under the title goes out of focus. */
+.fade {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 96px;
+  background: linear-gradient(var(--paper), transparent);
+  opacity: 0.8;
+  backdrop-filter: blur(5px);
+  mask-image: linear-gradient(#000 35%, transparent);
+  pointer-events: none;
+}
+
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Where little room is left beside the panel. */
+:where(.tight) .pill {
+  height: 44px;
+  padding: 0 14px;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .pill {
+    height: 44px;
+    padding: 0 14px;
+    gap: 8px;
+  }
+}

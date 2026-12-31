@@ -1,0 +1,164 @@
+# The same given name from one language to another, one name per line: French first, then
+# Latin | Polish | Italian | German | Spanish and Catalan. What separates them, capitals
+# and accents do not count. In an act, two forms of one line are the same name, to the
+# letter: proposal.py lets them prove a parent.
+#
+# A form is only here when it is surely this name, in all of these languages. When in
+# doubt, leave it out: a search can still add it as a variant of somebody. Thus not here:
+# - what is another name elsewhere: Andrea and Simone (a man in Italian, a woman in
+#   French), Jana, Józefa, Franciszka, Ludwika, Justyna, Krystyna, Paulina (a man of
+#   whom one is the son in Polish, or a woman), Marii (Maria in Polish, Marius in Latin), Antonii,
+#   Joanne, Joan, Isabel;
+# - what is also a common word: a Catalan form of Pierre is "père" without its accent,
+#   that of Paul is a town, Augusti and Julii are months, felicis "of happy memory";
+# - names of both men and women, as Claude and Dominique;
+# - diminutives, but for Hans;
+# - what is more often a surname, in the south of France or in Spain: Esteve, Jaume,
+#   Vicente.
+# The Latin forms are those of "Joannes", "filius Joannis" and "ex Joanne"; the Polish
+# ones, of "Piotr" and "syn Piotra".
+
+# Men
+Adalbert | Adalbertus Adalberti Adalberto | Wojciech Wojciecha
+Adam | Adamus Adami Adamo | | | | Adán
+Adrien | Adrianus Adriani Adriano Hadrianus Hadriani | Adrian
+Albert | Albertus Alberti Alberto
+Alexandre | Alexander Alexandri Alexandro | Aleksander | Alessandro | | Alejandro
+Alexis | Alexius Alexii Alexio | Aleksy Aleksego | Alessio | | Alejo Aleix
+Alphonse | Alphonsus Alphonsi Alphonso | Alfons | Alfonso
+Ambroise | Ambrosius Ambrosii Ambrosio | Ambroży Ambrożego | Ambrogio
+André | Andreas Andreae | Andrzej Andrzeja | | | Andrés Andreu
+Antoine | Antonius Antonio | Antoni Antoniego | | Anton
+Arnaud | Arnaldus Arnaldi Arnaldo
+Augustin | Augustinus Augustini Augustino | Augustyn | Agostino | | Agustín Agustí
+Balthazar | Balthasar Balthasaris | Baltazar | Baldassarre | | Baltasar
+Baptiste | Baptista Baptistae | | Battista | | Bautista
+Barthélemy | Bartholomaeus Bartholomaei Bartholomaeo Bartholomeus Bartholomei Bartholomeo | Bartłomiej Bartłomieja | Bartolomeo | Bartholomäus | Bartolomé Bartomeu
+Basile | Basilius Basilii Basilio | Bazyli Bazylego
+Benoît | Benedictus | Benedykt | Benedetto | Benedikt | Benito Benet
+Bernard | Bernardus Bernardi Bernardo | | | Bernhard | Bernat
+Blasius Blasii Blasio | Błażej Błażeja | Biagio | | Blas
+Casimir | Casimirus Casimiri Casimiro | Kazimierz Kazimierza | | Kasimir
+Charles | Carolus Caroli Carolo | Karol | Carlo | Karl Carl | Carlos Carles
+Christophe | Christophorus Christophori Christophoro | Krzysztof | Cristoforo | Christoph | Cristóbal Cristòfol
+Clément | Clemens Clementis Clemente | Klemens Klemensa | | | Climent
+Denis | Denys | Dionysius Dionysii Dionysio Dionisius Dionisii | Dionizy Dionizego | Dionisio Dionigi | | Dionís
+Édouard | Eduardus Eduardi Eduardo | Edward | Edoardo | Eduard
+Éloi | Eligius Eligio | Eligiusz | | | Eloy
+Étienne | Stephanus Stephani Stephano | Szczepan Szczepana Stefan | Stefano | Stephan | Esteban
+Eugène | Eugenius Eugenio | Eugeniusz Eugeniusza | | Eugen
+Eustache | Eustachius Eustachii Eustachio | Eustachy Eustachego | | | Eustaquio
+Ferdinand | Ferdinandus Ferdinandi Ferdinando | Ferdynand
+François | Franciscus Francisci Francisco | Franciszek | Francesco | Franz | Francesc
+Frédéric | Fridericus Friderici Friderico Fredericus Frederici | Fryderyk | Federico | Friedrich
+Gaspard | Gasparus Gaspari Casparus Caspari | Kasper Kacper | Gaspare | Kaspar Caspar | Gaspar
+Georges | Georgius Georgii Georgio | Jerzy Jerzego | Giorgio | Georg | Jorge Jordi
+Gérard | Gerardus Gerardi Gerardo | | | Gerhard
+Gervais | Gervasius Gervasii Gervasio | Gerwazy Gerwazego
+Gilles | Aegidius Aegidii Aegidio Egidius Egidii Egidio | Idzi Idziego
+Grégoire | Gregorius Gregorii Gregorio | Grzegorz Grzegorza | | Gregor | Gregori
+Guillaume | Guillelmus Guillelmi Guillelmo Guilielmus Guilielmi Guillermus Guillermi Wilhelmus Wilhelmi Willelmus Willelmi | | Guglielmo | Wilhelm | Guillermo Guillem
+Henri | Henricus Henrici Henrico | Henryk | Enrico | Heinrich | Enrique Enric
+Hippolyte | Hippolytus Hippolyti | Hipolit | Ippolito | | Hipólito
+Ignace | Ignatius Ignatii Ignatio | Ignacy Ignacego | Ignazio | Ignaz | Ignacio Ignasi
+Jacques | Jacobus Jacobi Jacobo Iacobus Iacobi | Jakub Jakuba | Giacomo Jacopo | | Jaime
+Jean | Jehan | Joannes Joannis Joanni Joannem Johannes Johannis Johanni Johannem Ioannes Ioannis Iohannes Iohannis | Jan Janem | Giovanni | Johann Johan Hans | Juan
+Jérôme | Hieronymus Hieronymi Hieronymo Hieronimus Hieronimi | Hieronim | Girolamo Gerolamo | | Jerónimo Jeroni
+Joachim | Joachimus Joachimi Joachimo | | Gioacchino | | Joaquín Joaquim
+Joseph | Josephus Josephi Josepho Iosephus Iosephi | Józef | Giuseppe | Josef | José Josep
+Julien | Julianus Juliani Juliano | Julian | Giuliano
+Justin | Justinus Justini Justino | Justyn | Giustino
+Ladislas | Ladislaus Ladislai Ladislao | Władysław
+Laurent | Laurentius Laurentii Laurentio | Wawrzyniec Wawrzyńca | Lorenzo | Lorenz Laurenz | Llorenç
+Léonard | Leonardus Leonardi Leonardo | | | Leonhard | Lleonard
+Léopold | Leopoldus Leopoldi Leopoldo
+Louis | Ludovicus Ludovici Ludovico | Ludwik | Luigi Lodovico | Ludwig | Luis Lluís
+Luc | Lucas Lucae | Łukasz Łukasza | Luca | Lukas | Lluc
+Marc | Marcus Marci Marco | Marek | | Markus | Marcos
+Marcel | Marcellus Marcelli Marcello | Marceli Marcelego | | | Marcelo
+Martin | Martinus Martini Martino | Marcin Marcina | | | Martí
+Mathieu | Matthieu | Matthaeus Matthaei Mathaeus Mathaei Matthaeo Matheus Mathei | Mateusz Mateusza | Matteo | Matthäus | Mateo Mateu
+Mathias | Matthias Matthiae Mathiae | Maciej Macieja | | | Matías
+Mathurin | Mathurinus Mathurini Maturinus Maturini
+Maurice | Mauritius Mauritii Mauritio Mauricius Mauricii Mauricio | Maurycy Maurycego | Maurizio | Moritz | Maurici
+Maximilien | Maximilianus Maximiliani | Maksymilian | Massimiliano | Maximilian | Maximiliano
+Michel | Michael Michaelis Michaeli | Michał | | | Miguel Miquel
+Nicolas | Nicolaus Nicolai Nicolao | Mikołaj Mikołaja | Niccolò Nicolò | Nikolaus | Nicolás Nicolau
+Paul | Paulus Pauli | Paweł Pawła | Paolo | | Pablo
+Philippe | Philippus Philippi Philippo | Filip | Filippo | Philipp | Felipe
+Pierre | Petrus Petri Petro | Piotr Piotra | Pietro Piero | Peter | Pedro
+Raphaël | Raphaelis | Rafał | Raffaele | | Rafael Rafel
+Raymond | Raymundus Raymundi Raymundo Raimundus Raimundi Raimundo | Rajmund | Raimondo | Raimund | Ramón
+Rémi | Rémy | Remigius Remigii Remigio | Remigiusz
+Richard | Richardus Richardi Ricardus Ricardi Ricardo | Ryszard | Riccardo
+Robertus Roberti Roberto
+Roch | Rochus Rochi | | Rocco | | Roque
+Rodolphe | Rudolphus Rudolphi Rodolphus Rodolphi | Rudolf | Rodolfo
+Sébastien | Sebastianus Sebastiani Sebastiano | Sebastian | | | Sebastià
+Sigismond | Sigismundus Sigismundi Sigismundo | Zygmunt Zygmunta | Sigismondo | Sigismund Sigmund | Segismundo
+Simon | Simonis Simoni | Szymon Szymona
+Stanislas | Stanislaus Stanislai Stanislao | Stanisław | | | Estanislao Estanislau
+Sylvestre | Silvester Silvestri Sylvester Sylvestri | Sylwester | Silvestro
+Thaddée | Thaddaeus Thaddaei Thaddeus Thaddei | Tadeusz Tadeusza | Taddeo | Thaddäus | Tadeo
+Théodore | Theodorus Theodori Theodoro | Teodor | Teodoro | Theodor
+Thomas | Thomae | Tomasz Tomasza | Tommaso | | Tomás
+Valentin | Valentinus Valentini Valentino | Walenty Walentego | | | Valentí
+Venceslas | Wenceslaus Wenceslai Venceslaus Venceslai | Wacław | Venceslao | Wenzel
+Victor | Victoris | Wiktor | Vittorio Vittore
+Vincent | Vincentius Vincentii Vincentio | Wincenty Wincentego | Vincenzo | Vinzenz | Vicenç
+Yves | Yvo Yvonis Ivo Ivonis | Iwo
+
+# Women
+Adélaïde | Adelaida | | Adelaide | Adelheid
+Agathe | Agatha Agathae | Agata Agaty
+Agnès | Agnetis | Agnieszka Agnieszki | Agnese
+Angélique | Angelica Angelicae | Angelika Angeliki
+Anne | Anna Annae | Anny | | | Ana
+Antoinette | Antonia Antoniae | | Antonietta
+Apolline | Apollonia Apolloniae | Apolonia
+Barbe | Barbara Barbarae | Barbary
+Brigitte | Brigitta Brigittae Brigida Brigidae | Brygida Brygidy
+Caroline | Carolina Carolinae | Karolina Karoliny | | Karoline
+Catherine | Catharina Catharinae Catherina Catherinae Katharina Katharinae | Katarzyna Katarzyny | Caterina | Katharine | Catalina
+Cécile | Caecilia Caeciliae Cecilia Ceciliae | Cecylia Cecylii | | Cäcilia
+Christine | Christina Christinae | Krystyny | Cristina
+Claire | Clara Clarae | Klara Klary | Chiara
+Cunégonde | Cunegundis Cunegunda Cunegundae | Kunegunda Kunegundy | Cunegonda | Kunigunde
+Dorothée | Dorothea Dorotheae | Dorota Doroty | Dorotea
+Élisabeth | Elisabetha Elisabethae Elizabeth Elizabetha Elizabethae | Elżbieta Elżbiety | Elisabetta | | Elisabet
+Émilie | Aemilia Aemiliae Emilia Emiliae
+Eugénie | Eugenia Eugeniae
+Eulalie | Eulalia Eulaliae | Eulalii
+Ève | Eva Evae | Ewa Ewy
+Françoise | Francisca Franciscae | Franciszki | Francesca | Franziska
+Geneviève | Genovefa Genovefae | Genowefa Genowefy | Genoveffa | | Genoveva
+Gertrude | Gertrudis | Gertruda Gertrudy | Geltrude | Gertrud
+Hedwige | Hedwigis Hedvigis | Jadwiga Jadwigi | Edvige | Hedwig | Eduvigis
+Hélène | Helena Helenae | Heleny | Elena
+Isabelle | Isabella Isabellae | Izabela Izabeli
+Jeanne | Joanna Joannae Johanna Johannae Ioanna Ioannae | | Giovanna | | Juana Joana
+Joséphine | Josephina Josephinae | Józefina Józefiny | Giuseppina | | Josefina
+Julie | Juliae | | Giulia
+Julienne | Julianae | Julianna Julianny
+Justine | Justina Justinae | Justyny | Giustina
+Louise | Ludovica Ludovicae | Ludwiki | Luisa Luigia | Luise | Lluïsa
+Lucie | Lucia Luciae | Łucja Łucji | | | Llúcia
+Madeleine | Magdalena Magdalenae | Magdaleny | Maddalena | Magdalene
+Marguerite | Margarita Margaritae Margaretha Margarethae Margareta Margaretae | Małgorzata Małgorzaty | Margherita | Margarethe Margarete | Margarida
+Marianne | Marianna Mariannae | Marianny Maryanna Maryanny
+Marie | Maria Mariae | Marya Maryi
+Marthe | Martha Marthae | Marta
+Mathilde | Mathildis | Matylda Matyldy | Matilde
+Monique | Monica Monicae | Monika Moniki
+Pauline | Paulinae | Pauliny | Paolina
+Pétronille | Petronilla Petronillae | Petronela Petroneli Petronella
+Rosalie | Rosalia Rosaliae | Rozalia Rozalii
+Rose | Rosa Rosae | Róża Róży
+Sophie | Sophia Sophiae | Zofia Zofii | Sofia
+Stéphanie | Stephania Stephaniae | Stefania Stefanii
+Suzanne | Susanna Susannae | Zuzanna Zuzanny | | | Susana
+Thècle | Thecla Theclae | Tekla Tekli | Tecla
+Thérèse | Theresia Theresiae Teresia Teresiae | Teresa Teresy | | Therese
+Ursule | Ursula Ursulae | Urszula Urszuli | Orsola
+Véronique | Veronica Veronicae | Weronika Weroniki | | Veronika
+Victoire | Victoria Victoriae | Wiktoria Wiktorii | Vittoria | Viktoria

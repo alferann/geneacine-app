@@ -1,0 +1,135 @@
+# French and English words that are also surnames, villages or file names. One of them
+# alone reveals nothing: check_private.py looks for it only beside another name.
+# Written from general knowledge, never from the real tree: a word that raises useless
+# alarms because of the real tree goes to noms_permis.txt, outside this repository.
+
+# People, unknown ones, trades
+anonyme inconnu inconnue inconnus unknown none null nobody someone person people personne
+homme femme enfant enfants fils fille pere mere frere soeur oncle tante cousin cousine
+parent parents conjoint epoux epouse veuf veuve jumeau jeune vieux ancien aine cadet child
+father mother brother sister husband wife partner friend young elder master claude
+abbe berger bergere boucher boulanger bouvier chapelier charbonnier charpentier charron
+chevalier clerc comte cordier cordonnier couturier cuisinier drapier duc ecuyer fabre
+facteur faure fermier fevre forestier forgeron fournier garde gardien jardinier juge
+laboureur macon maire maitre marchand marechal marin marquis menuisier mercier messager
+meunier moine mineur musicien notaire ouvrier parmentier pasteur pecheur peintre pelletier
+potier prevost pretre prieur prince reine roi royer sabotier sacristain seigneur sergent
+serrurier soldat tailleur teinturier templier tisserand tonnelier tuilier vacher valet
+vicaire vigneron voisin baker barber bishop butcher carpenter carter cook cooper dean
+farmer fisher gardener hunter judge king knight mason merchant miller painter parker
+porter potter prince queen sailor shepherd singer smith tailor taylor turner walker weaver
+
+# What somebody or something is like
+beau belle blanc blanche bleu blond bon bonne brave bref brun brune chaud clair claire
+content court courte dernier double doux droit dur entier faux fier fort forte franc frais
+froid gauche grand grande grands gris gros grosse haut haute hardi jaune joli jolie joyeux
+large leger lent libre long longue lourd meilleur mince moyen noble noir noire nouveau
+nouvelle parfait pauvre petit petite petits plein premier premiere propre prudent rapide
+riche rond rouge rousse roux sage sain saint sainte saints sauvage seul simple sourd vert
+verte vieille vieil vivant vrai black blue brown clean clear dark dead early fast first
+free full good gray great green grey hard hidden high kind last late light living little
+long main open plain pure quick rich right round safe sharp short silver small soft start
+static strong sweet swift true vague warm white wild wise wrong yellow
+
+# Places in a landscape or a town
+abbaye aire arbre arbres bassin bief bois bord borde borne bosquet bourg bourgade breche brousse
+butte camp campagne canal canton carrefour cave centre chamber chambre champ champs chapelle
+chateau chemin chene cite clos clocher coin colline combe commune comte cote coteau cour
+cours couvent croix dame departement desert digue domaine eglise entree etang fermes ferme
+fontaine foret forge fort fosse gare gorge grange grotte gue hameau hopital hotel house ile
+iles jardin lande lavoir lieu lieux lisiere maison mairie manoir marais marche mare mer
+montagne mont monts motte moulin moulins mur nord ouest palais parc paroisse passage paves
+pays place plage plaine plaines plateau pont ponts port porte portes pre pres presbytere
+prison province puits quartier region rive riviere rivieres roche rocher roches route rue
+ruelle ruisseau sable sables source sources sud terre terres tour tours val vallee vallees
+verger vigne vignes village villages ville villeneuve villes vivier voie banks bridge brook
+burn bush castle chapel church city corner county court cross dale farm field fields ford
+forest garden gate glen grove hall harbour hill hills home island lake land lane marsh mill
+moor mount orchard park place point pool port ridge river road rock sands shore spring
+stone stream street town tower vale valley view village ward water wells wood woods
+
+# Nature, things, food, time
+abeille acier agneau aigle amande ange argent aube automne aigle bataille baton beurre biche
+bijou boeuf boisson boite bonheur botte bouche bouton bras brebis brique cadeau canard carre
+cerf cerise chance chant charme chat chaton cheval chevre chien ciel cire cochon coeur colombe
+coq coquille corbeau corde corne couronne couteau cuivre dent diamant diable dieu eau ecaille
+epee epine esperance etoile faucon fer feu feuille fleur fleury flamme force foudre fourmi
+fromage fruit gant gateau genet geant glace grain graine grele grive guerre herbe heron hiver
+homard huile jambe jour joie laine lait lampe lance lapin larme lierre lievre lion lis livre
+loup louve lumiere lune marteau matin merle miel midi minuit moineau monde mouche mouton
+mousse muguet navire neige noel nuage nuit oiseau olive ombre orage orange orge ours paille
+pain paix panier paon paradis pascal peche perle perche perdrix pied pierre pierres pigeon pin
+pinson plume pluie poire pois poisson poivre pomme pommier poule prune racine raisin renard
+rose rosee roseau rosier sang sapin sauvage sel serpent soir soleil sorbier souris tonnerre
+trefle tresor truite vache veau vent violette voile angel apple arrow ash barley beach bean
+bear bell berry bird book bread branch bull cane cherry coal corn cotton crane crow daisy day
+diamond dove eagle elder fire fish flower fox frost gold grass hart hawk head heart holly horn
+horse iron ivy lamb leaf lily lion marble moon moss night nut olive pear pearl pepper pike
+rain raven reed rice ring rose rush sage salt seal seed sheep snow star steel storm summer
+sun swan thorn time tree vine wheat wind winter wolf wool
+julien gregorien republicain calendrier calendar janvier fevrier mars avril juin juillet aout septembre octobre novembre decembre lundi mardi
+mercredi jeudi vendredi samedi dimanche january february march april june july august
+september october november december monday tuesday wednesday thursday friday saturday sunday
+
+# Documents and their files
+acte actes album annexe archive archives arrivee article attestation audio avis bapteme
+baptemes cadre cahier carnet carte cartes certificat contrat copie copies couverture couple
+courrier deces depart dessin diplome document documents dossier extrait famille familles
+faire fiche fiches fichier fichiers groupe image images inhumation lettre lettres liste
+livret mariage mariages matricule media medias militaire minute naissance naissances note
+notes numero page pages papier part photo photos piece plan plaque portrait portraits
+recensement recto registre registres scan scans signature table tableau testament timbre
+titre tombe verso video
+departemental departementales national nationales municipal municipales communal communales
+paroissial paroissiaux paroissiales notarial notariales recherche recherches site sites baptism birth burial card census certificate death draft family file
+files folder letter marriage picture pictures record records register scanned untitled wedding
+
+# Words of code and of everyday writing
+about above access action active after again agent alert alias align also amount anchor apply
+area array assert async await back backend base basic batch before begin below best between
+binary blob block board body border both bottom bounds bound break browser buffer build button
+cache call card case cast catch center chain change char chart check choice class click client
+clone close code color column command comment commit common compare complete config connect
+console constant copy core count cover create current cursor data date dates debug deep default
+define delete depth design detail device digest direct display dock done down drag draw drive
+drop each edge edit element else empty enable encode engine enter entry error even event every
+exact example except exit expect export extend extra fail false feature fetch field filter
+final find fixed flag flex float flow focus font foot footer form format found frame from
+front function future general given glass global graph grid group guard guide handle hash have
+header height hello help here hide history hold hook host hover icon image import index init
+inline inner input insert inside into issue item items join just keep keys label language layer
+layout learn left length less level library limit line lines link links list load local locate
+lock login logs loop lower made make mark mask match matter maximum mean member memory menu
+merge message meta method middle minimum minor mode model module more most mouse move much name
+named names native near need nest never next node nodes noise normal note nothing number object
+offset once only option order origin other outer output over owner pack package pages paint
+panel parse parts pass past patch path pattern pause peer pending pick pipe pixel play plus
+pointer pool post power press preview price primary print private process product profile
+project promise proof protect proxy public pull push query queue quote radius raise random
+range rate read ready reason region release remote render repeat replace reply report request
+require reset resolve rest result return review role root rotate router rows rule rules same
+sample save scale schema scope score screen script scroll search second secret section secure
+select self send series server service session shade shadow shape share sheet shell shift show
+side sign signal single site size skip slice slot snap sort sound space span spec speed split
+spread stack staged stamp state status step steps still stop storage store strict string style
+such sure switch symbol sync syntax system take target task team template test tests text than
+that them theme then there these they thin thing this those thread through tick title today
+toggle token tool tools total touch trace track trail tree trigger trim tuple type types under
+undo union unit until update upload upper user users valid value values version very view void
+wait walk want watch wave week what when where which while whole wide width will window wire
+with within without word words work world wrap write year years your zero zone zoom
+alors apres aussi autant autre autres avant avec avoir beaucoup bien bientot cause ceci cela
+celle celles celui cent cependant certain certains cette ceux chaque chez choix chose choses
+cinq combien comme comment compte contre conseil coup dans danger debut dedans dehors deja
+demain depuis derriere deux devant dire dit dix donc donnee donnees dont droite effet elle
+elles encore ensemble ensuite entre envers erreur espace essai est etape etat etre exemple
+face facon faire fait faits fete fin fois fond forme gens guide heure heures hier histoire
+hors huit idee jamais jeu jeux jusque leur leurs loin lors lorsque lumiere mais mal malgre
+mauvais meme memes mieux milieu mille mise mode moins mois moment monsieur madame mort mot
+mots moyenne neuf nombre nom noms notre notres nous ordre partie parties partir partout pas
+passe pendant pensee personnes peu peur peut plus plusieurs plutot poids police pour pourquoi
+pouvoir prenom prenoms presque preuve prix pris quand quatre quel quelle quelque question qui
+quoi raison regard regle reste retour rien sans sept service seulement siecle signe six soin
+sorte sortie sous souvent suite suivant suivre sujet sur tant tard temps tenir tete toit
+toujours tous tout toute toutes travail trois trop trouve type usage utile vers vie vingt voici
+voila voir voix votre vous vraiment vue zone

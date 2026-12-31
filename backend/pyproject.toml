@@ -1,0 +1,46 @@
+[project]
+name = "geneacine"
+version = "0.1.0"
+description = "Personal genealogy web app with honest, evidence-first AI research"
+requires-python = ">=3.13"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "fastapi>=0.168",
+    "pillow>=13.0",
+    "pypdfium2>=5.16",
+    "uvicorn>=0.58",
+]
+
+[project.scripts]
+geneacine = "geneacine.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18",
+    "pytest>=9.2",
+    "pytest-xdist>=3.8",
+    "ruff>=0.17",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "../demo"]
+testpaths = ["tests"]
+addopts = "-q"
+tmp_path_retention_policy = "failed"
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]

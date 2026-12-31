@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Stands for Claude Code: knows the same options, and does what $HOME/claude.json says.
+
+Shown an image, it does what `read` says when it is there: `answer` in the shape asked for.
+Given events of the tree, what `sort` says.
+It starts the desk as the real one does, from --mcp-config, and calls no tool that its
+options do not allow. What it was given and what it was told is in $HOME/claude.log.
+"""
+
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from sorting_plan import is_sort, sort
+
+ALONE = {
+    "--print", "--restricted", "--no-session-persistence", "--strict-mcp-config",
+    "--disable-slash-commands", "--no-chrome", "--verbose",
+}  # fmt: skip
+ONE = {
+    "--permission-mode", "--permission-prompts", "--model", "--output-format",
+    "--system-prompt", "--tools", "--input-format", "--json-schema",
+}  # fmt: skip
+SEVERAL = {"--mcp-config", "--allowedTools", "--disallowedTools"}
+
+given, left = {}, sys.argv[1:]
+while left:
+    option = left.pop(0)
+    if option in ALONE:
+        given[option] = True
+    elif option in ONE:
+        given[option] = left.pop(0)
+    elif option in SEVERAL:
+        given[option] = []
+        while left and not left[0].startswith("--"):
+            given[option].append(left.pop(0))
+    else:
+        sys.exit(f"error: unknown option '{option}'")
+
+home = Path(os.environ["HOME"])
+plan = json.loads((home / "claude.json").read_text())
+log = {"options": given, "env": dict(os.environ), "cwd": os.getcwd(), "answers": []}
+log["asked"] = sys.stdin.read()
+if "--json-schema" in given:
+    if is_sort(json.loads(given["--json-schema"])) and "sort" in plan:
+        (told,) = json.loads(log["asked"])["message"]["content"]
+        plan = sort(plan["sort"], told["text"])
+    plan = plan.get("read", plan)
+    done = {"type": "result", "is_error": False, "result": ""}
+    plan.setdefault("says", [done | {"structured_output": plan.get("answer")}])
+
+
+def say(**said):
+    print(json.dumps(said), flush=True)
+
+
+def keep():
+    (home / "claude.log").write_text(json.dumps(log))
+
+
+def desk():
+    (server,) = json.loads(given["--mcp-config"][0])["mcpServers"].values()
+    # Nothing of ours but this, as the real one does.
+    env = {"PATH": os.environ["PATH"], "HOME": str(home)} | server["env"]
+    return subprocess.Popen(
+        [server["command"], *server["args"]],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        env=env,
+        text=True,
+    )
+
+
+def ask(process, number, method, **params):
+    message = {"jsonrpc": "2.0", "id": number, "method": method, "params": params}
+    process.stdin.write(json.dumps(message) + "\n")
+    process.stdin.flush()
+    return json.loads(process.stdout.readline())["result"]
+
+
+say(type="system", subtype="init")
+if calls := plan.get("calls"):
+    process = desk()
+    ask(process, 0, "initialize", protocolVersion="2025-11-25")
+    names = [tool["name"] for tool in ask(process, 1, "tools/list")["tools"]]
+    log["tools"] = names
+    for number, (name, arguments) in enumerate(calls, 2):
+        allowed = f"mcp__geneacine__{name}" in given["--allowedTools"]
+        if not allowed or name not in names:
+            log["answers"].append("denied")
+            continue
+        found = ask(process, number, "tools/call", name=name, arguments=arguments)
+        log["answers"].append(found)
+        keep()
+    process.stdin.close()
+    process.wait()
+keep()
+if leaves := plan.get("leaves"):
+    # Out of its session, and of the ones who started it.
+    code = "import os, sys, time; os.fork() and os._exit(0); os.setsid();"
+    code += "open(sys.argv[1], 'w').write(str(os.getpid())); time.sleep(600)"
+    subprocess.run([sys.executable, "-c", code, leaves], check=True)
+time.sleep(plan.get("sleeps", 0))
+if plan.get("floods"):
+    while True:
+        sys.stdout.write("x" * 65536)
+for one in plan.get("says", [{"type": "result", "is_error": False, "result": "ok"}]):
+    say(**one)
+sys.exit(plan.get("code", 0))

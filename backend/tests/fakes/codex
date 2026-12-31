@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Stands for Codex: knows the same options, and answers what $HOME/codex.json says.
+
+Or, when they are there, what `copy` says for a piece to copy, `judge` for the opinions
+`read` for a document that the user has read, and `sort` for events of the tree. What it was given is in $HOME/codex.log, one call after the other.
+"""
+
+import json
+import os
+import sys
+import time
+from hashlib import sha256
+from pathlib import Path
+
+from sorting_plan import is_sort, sort
+
+ALONE = {
+    "--ephemeral", "--ignore-user-config", "--ignore-rules", "--strict-config",
+    "--skip-git-repo-check", "--no-subagents", "--no-read-memories", "--json",
+}  # fmt: skip
+ONE = {
+    "--sandbox", "--web-search", "--disable", "--config", "--model", "--effort",
+    "--output-schema", "--image",
+}  # fmt: skip
+
+command, *left = sys.argv[1:]
+given = {}
+while left:
+    option, _, value = left.pop(0).partition("=")
+    if option in ALONE:
+        given[option] = True
+    elif option in ONE:
+        given.setdefault(option, []).append(value or left.pop(0))
+    elif option != "-":
+        sys.exit(f"error: unexpected argument '{option}' found")
+
+home = Path(os.environ["HOME"])
+plan = json.loads((home / "codex.json").read_text())
+images = [sha256(Path(one).read_bytes()).hexdigest() for one in given.get("--image", [])]
+log = {
+    "command": command,
+    "options": given,
+    "env": dict(os.environ),
+    "asked": sys.stdin.read(),
+    "shape": json.loads(Path(given["--output-schema"][0]).read_text()),
+    "images": images,
+}
+with (home / "codex.log").open("a") as file:
+    file.write(json.dumps(log) + "\n")
+wanted = log["shape"].get("properties", {})
+if is_sort(wanted) and "sort" in plan:
+    plan = {"judge": sort(plan["sort"], log["asked"])}
+plan = plan.get("read" if "actes" in wanted else "copy" if "lisible" in wanted else "judge", plan)
+time.sleep(plan.get("sleeps", 0))
+if complaint := plan.get("complains"):
+    sys.exit(complaint)
+events = plan.get("events")
+if events is None:
+    text = json.dumps(plan["answer"])
+    message = {"type": "agent_message", "text": text}
+    events = [
+        {"type": "thread.started"},
+        {"type": "item.completed", "item": {"type": "error", "message": "code mode"}},
+        {"type": "item.completed", "item": message},
+        {"type": "turn.completed"},
+    ]
+for one in events:
+    print(json.dumps(one), flush=True)
+sys.exit(plan.get("code", 0))
